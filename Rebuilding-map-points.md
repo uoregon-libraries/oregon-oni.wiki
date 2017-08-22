@@ -41,3 +41,8 @@ The fix requires destroying the "St. Helens" entry in the JSON, which should loo
 Copy and paste all papers (currently just The Oregon mist) into the proper "Saint Helens" entry's "papers" list.
 
 If new places end up overlapping, this same general process still applies.
+
+3: Put the new map into the wrapper project
+---
+
+Get `/tmp/map.json` into the theme (this project), in `static/js/cities_list.js`.
